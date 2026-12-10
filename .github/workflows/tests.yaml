@@ -8,7 +8,7 @@ on:
 
 jobs:
   testing:
-    uses: qutech-delft/github-actions/.github/workflows/poetry-tests.yaml@cffd1e0ee431bb2f9d21264d9461eadaa8328492
+    uses: qutech-delft/github-actions/.github/workflows/poetry-tests.yaml@3cd47f81ce13f0babeca94fe70451d065ebba889
     with:
       e2e_path: 'tests/e2e_test.py'
       idp_url: 'https://quantum-inspire-staging.eu.auth0.com'
